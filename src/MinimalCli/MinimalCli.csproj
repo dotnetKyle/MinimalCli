@@ -36,7 +36,7 @@
 	
 	<ItemGroup>
 		<!-- Runtime library nuget dependencies -->
-		<PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
-		<PackageReference Include="System.CommandLine" Version="3.0.0" />
+		<PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
+		<PackageReference Include="System.CommandLine" Version="3.0.1" />
 	</ItemGroup>
 </Project>
